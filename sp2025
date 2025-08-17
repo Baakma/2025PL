@@ -1,0 +1,163 @@
+{
+"name": "ดูบอลออนไลน์",
+"author": "Baakma",
+"image": "https://png.pngtree.com/png-clipart/20220604/original/pngtree-live-football-streaming-glitch-icon-png-image_7927001.png",
+"url": "",
+"info": "", "stations": [
+{ 
+"name": "", 
+"image": "https://doballlive.com/wp-content/uploads/2023/09/logo.png", 
+"info": "doballlive.com",
+"url": "https://doballlive.com/?type=FOOTBALL", 
+"embed": true},
+{ 
+"name": "", 
+"image": "https://livesod365.co/wp-content/uploads/2024/06/logo-header.png", 
+"info": "livesod365",
+"url": "https://livesod365.co/", 
+"embed": true},
+{ 
+"name": "", 
+"image": "https://cdn.baygonhero.com/images/soccer/leagues/bghr-premier-league-hixUloiedY0CPIar.png", 
+"info": "baan-ball",
+"url": "https://www.baan-ball.com/live", 
+"embed": true},
+{ 
+"name": "", 
+"image": "https://www.heng99bet.com/wp-content/uploads/2022/10/Untitled-1-Recovered.jpg.webp", 
+"info": "heng99bet",
+"url": "https://www.heng99bet.com/channels", 
+"embed": true},
+
+{ 
+"name": "", 
+"image": "https://i.ytimg.com/vi/62PmsWB3XDQ/maxresdefault.jpg", 
+"info": "dooballthai",
+"url": "https://dooballthai.net/", 
+"embed": true},
+
+{"name":"","image":"https://api.rentm3u8.com/images/png/th-monomax01.png",
+ "url":"https://embed-1.rentm3u8.com/dooball66v2/ajax_player.php?channel=th-monomax01&api_key=MIcWPyCpm6maZGJQ",
+ "referer":"https://livescorethai1.com/","embed": true},
+ 
+ {"name":"","image":"https://api.rentm3u8.com/images/png/th-monomax02.png",
+ "url":"https://embed-1.rentm3u8.com//dooball66v2/ajax_player.php?channel=th-monomax02&api_key=MIcWPyCpm6maZGJQ",
+ "referer":"https://livescorethai1.com/","embed": true},
+ 
+ {"name":"","image":"https://api.rentm3u8.com/images/png/th-monomax03.png",
+ "url":"https://embed-1.rentm3u8.com//dooball66v2/ajax_player.php?channel=th-monomax03&api_key=MIcWPyCpm6maZGJQ",
+ "referer":"https://livescorethai1.com/","embed": true},
+ 
+ {"name":"","image":"https://api.rentm3u8.com/images/png/th-monomax04.png",
+ "url":"https://embed-1.rentm3u8.com//dooball66v2/ajax_player.php?channel=th-monomax04&api_key=MIcWPyCpm6maZGJQ",
+ "referer":"https://livescorethai1.com/","embed": true},
+ 
+ {"name":"","image":"https://api.rentm3u8.com/images/png/th-monomax05.png",
+ "url":"https://embed-1.rentm3u8.com//dooball66v2/ajax_player.php?channel=th-monomax05&api_key=MIcWPyCpm6maZGJQ",
+ "referer":"https://livescorethai1.com/","embed": true},
+ 
+ {"name":"","image":"https://api.rentm3u8.com/images/png/th-monomax06.png",
+ "url":"https://embed-1.rentm3u8.com//dooball66v2/ajax_player.php?channel=th-monomax06&api_key=MIcWPyCpm6maZGJQ",
+ "referer":"https://livescorethai1.com/","embed": true},
+
+{"name":"","image":"https://api.rentm3u8.com/images/png/th-monomax07.png",
+ "url":"https://embed-1.rentm3u8.com//dooball66v2/ajax_player.php?channel=th-monomax07&api_key=MIcWPyCpm6maZGJQ",
+ "referer":"https://livescorethai1.com/","embed": true},
+ 
+ {"name":"","image":"https://api.rentm3u8.com/images/png/th-monomax08.png",
+ "url":"https://embed-1.rentm3u8.com//dooball66v2/ajax_player.php?channel=th-monomax08&api_key=MIcWPyCpm6maZGJQ",
+ "referer":"https://livescorethai1.com/","embed": true},
+ 
+
+{"name"          :  "Monomax1 H",
+"image"          :  "https://dookeela2.live/uploads/1753517049.png",
+"url"            :  "https://dookeela2.live/live-tv/monomax1",
+"referer"		 :  "https://dookeela2.live/",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "channel1",
+"image"          :  "https://dooballlive.net/images/logo.png",
+"url"            :  "https://dooballlive.net/ch/channel1",
+"referer"		 :  "https://dooballlive.net/ch/channel1",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "channel2",
+"image"          :  "https://dooballlive.net/images/logo.png",
+"url"            :  "https://dooballlive.net/ch/channel2",
+"referer"		 :  "https://dooballlive.net/ch/channel2",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "channel3",
+"image"          :  "https://dooballlive.net/images/logo.png",
+"url"            :  "https://dooballlive.net/ch/channel3",
+"referer"		 :  "https://dooballlive.net/ch/channel3",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "channel4",
+"image"          :  "https://dooballlive.net/images/logo.png",
+"url"            :  "https://dooballlive.net/ch/channel4",
+"referer"		 :  "https://dooballlive.net/ch/channel4",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "monomax1",
+"image"          :  "https://dookeela2.live/uploads/1753517049.png",
+"url"            :  "https://www.heng99bet.com/live/monomax1",
+"referer"		 :  "https://www.heng99bet.com/live/monomax1",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "monomax2",
+"image"          :  "https://www.heng99bet.com/wp-content/uploads/2025/07/tv-station-4681.png.webp",
+"url"            :  "https://www.heng99bet.com/live/monomax2",
+"referer"		 :  "https://www.heng99bet.com/live/monomax2",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "monomax3",
+"image"          :  "https://www.heng99bet.com/wp-content/uploads/2025/08/tv-station-4682.png.webp",
+"url"            :  "https://www.heng99bet.com/live/monomax3",
+"referer"		 :  "https://www.heng99bet.com/live/monomax3",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "monomax4",
+"image"          :  "https://www.heng99bet.com/wp-content/uploads/2025/07/tv-station-4683.png.webp",
+"url"            :  "https://www.heng99bet.com/live/monomax4",
+"referer"		 :  "https://www.heng99bet.com/live/monomax4",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "monomax5",
+"image"          :  "https://www.heng99bet.com/wp-content/uploads/2025/08/tv-station-4684.png.webp",
+"url"            :  "https://www.heng99bet.com/live/monomax5",
+"referer"		 :  "https://www.heng99bet.com/live/monomax5",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+{"name"          :  "monomax6",
+"image"          :  "https://www.heng99bet.com/wp-content/uploads/2025/08/tv-station-4685.png.webp",
+"url"            :  "https://www.heng99bet.com/live/monomax6",
+"referer"		 :  "https://www.heng99bet.com/live/monomax6",
+"userAgent"		 :	"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+"desktop"		 :	"true",
+"playInNatPlayer":  "true"},
+
+
+
+
+]
